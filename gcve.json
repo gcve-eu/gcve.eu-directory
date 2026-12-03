@@ -399,6 +399,16 @@
     "updated_at": "2026-11-11T17:05:29Z"
   },
   {
+    "id": 2015,
+    "short_name": "Cédric Bonhomme",
+    "full_name": "Cédric Bonhomme",
+    "cpe_vendor_name": "cedricbonhomme",
+    "gcve_url": "https://www.cedricbonhomme.org/disclosures/",
+    "gcve_pull_api": "https://www.cedricbonhomme.org",
+    "gcve_api": "https://www.cedricbonhomme.org/api/gcve/publication",
+    "gcve_dump": "https://www.cedricbonhomme.org/dumps/gna-2015.ndjson"
+  },
+  {
     "id": 2342,
     "short_name": "Pentagrid",
     "full_name": "Pentagrid AG",
